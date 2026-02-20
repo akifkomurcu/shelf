@@ -27,6 +27,9 @@
 		E15AED082F3BB1EF007DA37F /* shelf.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = shelf.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E15AED152F3BB1F0007DA37F /* shelfTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = shelfTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		E15AED1F2F3BB1F0007DA37F /* shelfUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = shelfUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E15AED342F3BB279007DA37F /* shelf.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = shelf.xcodeproj; sourceTree = "<group>"; };
+		E1B0DB592F3BDA300091FEA2 /* shelf.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = shelf.xcodeproj; sourceTree = "<group>"; };
+		E1BE9BD62F3CF06000B6654B /* shelf.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = shelf.xcodeproj; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -89,6 +92,21 @@
 				E15AED152F3BB1F0007DA37F /* shelfTests.xctest */,
 				E15AED1F2F3BB1F0007DA37F /* shelfUITests.xctest */,
 			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E15AED362F3BB279007DA37F /* Products */ = {
+			isa = PBXGroup;
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E1B0DB5D2F3BDA300091FEA2 /* Products */ = {
+			isa = PBXGroup;
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E1BE9BDA2F3CF06000B6654B /* Products */ = {
+			isa = PBXGroup;
 			name = Products;
 			sourceTree = "<group>";
 		};
@@ -198,6 +216,20 @@
 			preferredProjectObjectVersion = 77;
 			productRefGroup = E15AED092F3BB1EF007DA37F /* Products */;
 			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = E15AED362F3BB279007DA37F /* Products */;
+					ProjectRef = E15AED342F3BB279007DA37F /* shelf.xcodeproj */;
+				},
+				{
+					ProductGroup = E1B0DB5D2F3BDA300091FEA2 /* Products */;
+					ProjectRef = E1B0DB592F3BDA300091FEA2 /* shelf.xcodeproj */;
+				},
+				{
+					ProductGroup = E1BE9BDA2F3CF06000B6654B /* Products */;
+					ProjectRef = E1BE9BD62F3CF06000B6654B /* shelf.xcodeproj */;
+				},
+			);
 			projectRoot = "";
 			targets = (
 				E15AED072F3BB1EF007DA37F /* shelf */,
@@ -398,7 +430,7 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = PGMZ526F5V;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
@@ -430,7 +462,7 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = PGMZ526F5V;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;

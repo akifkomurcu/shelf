@@ -9,9 +9,12 @@ import SwiftUI
 
 @main
 struct shelfApp: App {
+    @NSApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
+
     var body: some Scene {
-        WindowGroup {
-            ContentView()
+        // Pencere yok — uygulama sadece menü çubuğunda yaşar
+        Settings {
+            EmptyView()
         }
     }
 }
